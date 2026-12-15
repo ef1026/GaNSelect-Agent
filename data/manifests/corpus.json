@@ -1,0 +1,250 @@
+{
+  "schema_version": "1",
+  "documents": [
+    {
+      "document_id": "IGT65R055D2_rev_1.1_d2b418f1",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "IGT65R055D2"
+      ],
+      "title": "IGT65R055D2 - CoolGaN Transistor 650 V G5 - Final datasheet",
+      "revision": "1.1",
+      "revision_date": "2026-03-05",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-igt65r055d2-datasheet-en.pdf",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-igt65r055d2-datasheet-en.pdf?download=true",
+      "local_path": "data/raw/datasheets/IGT65R055D2__rev_1.1__d2b418f1.pdf",
+      "sha256": "d2b418f11dd7b708d87a12372047e561a9a4a537e74e4c62f11b252e4d286645",
+      "page_count": 19,
+      "downloaded_at": "2026-09-14T12:59:55.353327Z",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "IGT65R025D2_rev_1.1_035033e3",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "IGT65R025D2"
+      ],
+      "title": "IGT65R025D2 - CoolGaN Transistor 650 V G5 - Final datasheet",
+      "revision": "1.1",
+      "revision_date": "2026-03-05",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-igt65r025d2-datasheet-en.pdf",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-igt65r025d2-datasheet-en.pdf?download=true",
+      "local_path": "data/raw/datasheets/IGT65R025D2__rev_1.1__035033e3.pdf",
+      "sha256": "035033e3c01776f2ba1c4c44840d90d3abbb055321b32113820dfefbfc19cce7",
+      "page_count": 19,
+      "downloaded_at": "2026-09-15T00:25:16.997199Z",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "IGT65R140D2_rev_1.1_b6045bcf",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "IGT65R140D2"
+      ],
+      "title": "IGT65R140D2 - CoolGaN Transistor 650 V G5 - Final datasheet",
+      "revision": "1.1",
+      "revision_date": "2026-03-05",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-igt65r140d2-datasheet-en.pdf",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-igt65r140d2-datasheet-en.pdf?download=true",
+      "local_path": "data/raw/datasheets/IGT65R140D2__rev_1.1__b6045bcf.pdf",
+      "sha256": "b6045bcff8674b2ddd849f67b96d3dce2891141945d743e904b823c452b3a48f",
+      "page_count": 19,
+      "downloaded_at": "2026-09-15T00:25:18.051002Z",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "IGLT65R055D2_rev_1.1_ae4ff089",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "IGLT65R055D2"
+      ],
+      "title": "IGLT65R055D2 - CoolGaN Transistor 650 V G5 - Final datasheet",
+      "revision": "1.1",
+      "revision_date": "2026-03-03",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iglt65r055d2-datasheet-en.pdf",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iglt65r055d2-datasheet-en.pdf?download=true",
+      "local_path": "data/raw/datasheets/IGLT65R055D2__rev_1.1__ae4ff089.pdf",
+      "sha256": "ae4ff0898201a71dfb479e14ca1f216fecb62f7873e595b2d3755ae833c44aa8",
+      "page_count": 19,
+      "downloaded_at": "2026-09-15T00:25:19.181055Z",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "IGOT65R055D2_rev_1.1_4e329a02",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "IGOT65R055D2"
+      ],
+      "title": "IGOT65R055D2 - CoolGaN Transistor 650 V G5 - Final datasheet",
+      "revision": "1.1",
+      "revision_date": "2026-03-05",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-igot65r055d2-datasheet-en.pdf",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-igot65r055d2-datasheet-en.pdf?download=true",
+      "local_path": "data/raw/datasheets/IGOT65R055D2__rev_1.1__4e329a02.pdf",
+      "sha256": "4e329a02bcffc94be3d9206664b181c3164924dd6e0f4b8b4974eeb5e03ab0e9",
+      "page_count": 17,
+      "downloaded_at": "2026-09-15T00:25:20.216007Z",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "IGLT65R110D2_rev_1.1_e355ee79",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "IGLT65R110D2"
+      ],
+      "title": "IGLT65R110D2 - CoolGaN Transistor 650 V G5 - Final datasheet",
+      "revision": "1.1",
+      "revision_date": "2026-03-03",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iglt65r110d2-datasheet-en.pdf",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iglt65r110d2-datasheet-en.pdf?download=true",
+      "local_path": "data/raw/datasheets/IGLT65R110D2__rev_1.1__e355ee79.pdf",
+      "sha256": "e355ee7901700cb27730e00c7d6e0cd51cba1238260a0f894f1f30525ef13efc",
+      "page_count": 19,
+      "downloaded_at": "2026-09-15T00:25:21.317076Z",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "AN152548_rev_1.0_29e3d752",
+      "source_type": "application_note",
+      "manufacturer": "Infineon",
+      "device_ids": [],
+      "title": "Optimizing soft-switching operation of GaN at high frequency",
+      "revision": "1.0",
+      "revision_date": "2025-09-11",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-coolgan-optimizing-soft-switching-operation-of-gan-at-high-frequency-applicationnote-en.pdf",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-coolgan-optimizing-soft-switching-operation-of-gan-at-high-frequency-applicationnote-en.pdf?download=true",
+      "local_path": "data/raw/application_notes/AN152548__rev_1.0__29e3d752.pdf",
+      "sha256": "29e3d752b1c78225f62a9b07c4bf6344ceba89c4427ed0b270a25c0fb4b82724",
+      "page_count": 31,
+      "downloaded_at": "2026-09-15T00:25:29.256684Z",
+      "review_status": "approved",
+      "review_notes": "AN152548 按厂商文档类型登记为应用笔记，仅用于解释一般原理。"
+    },
+    {
+      "document_id": "GS66502B_rev_200402_3c238b75",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "GS66502B"
+      ],
+      "title": "GS66502B — GaN Systems 650 V E-mode GaN transistor",
+      "revision": "200402",
+      "revision_date": null,
+      "official_url": "https://www.infineon.cn/assets/row/public/documents/24/49/infineon-gs66502b-datasheet-en.pdf",
+      "download_url": "https://www.infineon.cn/assets/row/public/documents/24/49/infineon-gs66502b-datasheet-en.pdf",
+      "local_path": "data/raw/datasheets/GS66502B__rev_200402__3c238b75.pdf",
+      "sha256": "3c238b75fb747e6f65d9b3fa44f806c5a0ee48ca787efcf1a01c867c54c3c877",
+      "page_count": 17,
+      "downloaded_at": "2026-12-11T07:06:30.229614+00:00",
+      "review_status": "approved",
+      "review_notes": "物理第1页说明原开发方 GaN Systems 和产品归属；其后印刷页码比物理页码小1。 原页以六位 Rev 编码标版，日期字段留空。"
+    },
+    {
+      "document_id": "GS66508T_rev_200402_d7bcf89c",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "GS66508T"
+      ],
+      "title": "GS66508T — GaN Systems 650 V E-mode GaN transistor",
+      "revision": "200402",
+      "revision_date": null,
+      "official_url": "https://www.infineon.cn/assets/row/public/documents/24/49/infineon-gs66508t-datasheet-en.pdf",
+      "download_url": "https://www.infineon.cn/assets/row/public/documents/24/49/infineon-gs66508t-datasheet-en.pdf",
+      "local_path": "data/raw/datasheets/GS66508T__rev_200402__d7bcf89c.pdf",
+      "sha256": "d7bcf89cad1108e085e59df7178f5aa79ff98c73cbae2274268d63a099702c0b",
+      "page_count": 20,
+      "downloaded_at": "2026-12-11T07:06:29.790716+00:00",
+      "review_status": "approved",
+      "review_notes": "物理第1页说明原开发方 GaN Systems 和产品归属；其后印刷页码比物理页码小1。 原页以六位 Rev 编码标版，日期字段留空。"
+    },
+    {
+      "document_id": "GS66516T_rev_210727_00795e95",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "GS66516T"
+      ],
+      "title": "GS66516T — GaN Systems 650 V E-mode GaN transistor",
+      "revision": "210727",
+      "revision_date": null,
+      "official_url": "https://www.infineon.cn/assets/row/public/documents/24/49/infineon-gs66516t-datasheet-en.pdf",
+      "download_url": "https://www.infineon.cn/assets/row/public/documents/24/49/infineon-gs66516t-datasheet-en.pdf",
+      "local_path": "data/raw/datasheets/GS66516T__rev_210727__00795e95.pdf",
+      "sha256": "00795e9590edea2583bf0728770091019aba13f38aa09107fc60efd97abb9200",
+      "page_count": 18,
+      "downloaded_at": "2026-12-11T07:06:29.907210+00:00",
+      "review_status": "approved",
+      "review_notes": "物理第1页说明原开发方 GaN Systems 和产品归属；其后印刷页码比物理页码小1。 原页以六位 Rev 编码标版，日期字段留空。"
+    },
+    {
+      "document_id": "GNP1150TCA-Z_rev_006_bfc83b32",
+      "source_type": "datasheet",
+      "manufacturer": "ROHM",
+      "device_ids": [
+        "GNP1150TCA-Z"
+      ],
+      "title": "GNP1150TCA-Z — ROHM 650 V enhancement mode GaN transistor",
+      "revision": "006",
+      "revision_date": "2023-12-05",
+      "official_url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/gan/hemt/gnp1150tca-z-e.pdf",
+      "download_url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/gan/hemt/gnp1150tca-z-e.pdf",
+      "local_path": "data/raw/datasheets/GNP1150TCA-Z__rev_006__bfc83b32.pdf",
+      "sha256": "bfc83b3208364c76730183efa52fc0dac964f8cd31e0d90f32f85cd11a4c1e4f",
+      "page_count": 12,
+      "downloaded_at": "2026-12-11T07:07:28.127925+00:00",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "GNP2050TD-Z_rev_001_512a6c2e",
+      "source_type": "datasheet",
+      "manufacturer": "ROHM",
+      "device_ids": [
+        "GNP2050TD-Z"
+      ],
+      "title": "GNP2050TD-Z — ROHM 650 V enhancement mode GaN transistor",
+      "revision": "001",
+      "revision_date": "2025-10-09",
+      "official_url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/gan/hemt/gnp2050td-z-e.pdf",
+      "download_url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/gan/hemt/gnp2050td-z-e.pdf",
+      "local_path": "data/raw/datasheets/GNP2050TD-Z__rev_001__512a6c2e.pdf",
+      "sha256": "512a6c2eaf4078f2a59503c080c9acb3d5b8cd7aa907cc994f196f8e642480ba",
+      "page_count": 24,
+      "downloaded_at": "2026-12-11T07:07:31.988261+00:00",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "GNP2070TD-Z_rev_002_6fb3794b",
+      "source_type": "datasheet",
+      "manufacturer": "ROHM",
+      "device_ids": [
+        "GNP2070TD-Z"
+      ],
+      "title": "GNP2070TD-Z — ROHM 650 V enhancement mode GaN transistor",
+      "revision": "002",
+      "revision_date": "2025-07-01",
+      "official_url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/gan/hemt/gnp2070td-z-e.pdf",
+      "download_url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/gan/hemt/gnp2070td-z-e.pdf",
+      "local_path": "data/raw/datasheets/GNP2070TD-Z__rev_002__6fb3794b.pdf",
+      "sha256": "6fb3794b376f4cdbb9090dfec5be45f943b755e8cd112201db9dc7e383c9d54e",
+      "page_count": 24,
+      "downloaded_at": "2026-12-11T07:07:32.414240+00:00",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    }
+  ]
+}

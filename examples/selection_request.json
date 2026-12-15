@@ -1,0 +1,38 @@
+{
+  "raw_text": "400 V 母线，选连续耐压至少 650 V 的 GaN，必须顶面散热；要求在 Tj=25°C、IG=26 mA、ID=7.9 A 的资料条件下，RDS(on) 最大值不超过 0.066 Ω。",
+  "input_source": "manual",
+  "hard_constraints": [
+    {
+      "constraint_id": "vds_min",
+      "field": "device_vds_rating_min_v",
+      "operator": ">=",
+      "value": 650,
+      "unit": "V",
+      "source_span": "连续耐压至少650V"
+    },
+    {
+      "constraint_id": "cooling",
+      "field": "cooling_type",
+      "operator": "==",
+      "value": "top_side",
+      "source_span": "必须顶面散热"
+    },
+    {
+      "constraint_id": "rds_max",
+      "field": "rds_on",
+      "operator": "<=",
+      "value": 0.066,
+      "unit": "ohm",
+      "value_type": "max",
+      "conditions": {
+        "tj_deg_c": 25,
+        "ig_a": 0.026,
+        "id_a": 7.9
+      },
+      "source_span": "人工核定的完整电阻条件"
+    }
+  ],
+  "operating_context": {
+    "bus_voltage_v": 400
+  }
+}

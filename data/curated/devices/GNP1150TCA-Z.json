@@ -1,0 +1,486 @@
+{
+  "synthetic": false,
+  "device_id": "GNP1150TCA-Z",
+  "manufacturer": "ROHM",
+  "technology_family": "ROHM E-mode GaN",
+  "package_code": "DFN8080AK",
+  "cooling_type": null,
+  "evidence_ids": {
+    "technology_family": [
+      "GNP1150TCA-Z_EV_TYPE"
+    ],
+    "package_code": [
+      "GNP1150TCA-Z_EV_TYPE"
+    ],
+    "cooling_review_context": [
+      "GNP1150TCA-Z_EV_TYPE",
+      "GNP1150TCA-Z_EV_RATINGS"
+    ]
+  },
+  "missing_fields": {
+    "cooling_type": "not_disclosed"
+  },
+  "parameters": [
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_CLASS",
+      "device_id": "GNP1150TCA-Z",
+      "name": "voltage_class",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V",
+      "value_type": "nominal",
+      "rating_kind": "not_applicable",
+      "conditions": {},
+      "evidence_id": "GNP1150TCA-Z_EV_TYPE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_VDS",
+      "device_id": "GNP1150TCA-Z",
+      "name": "vds",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "ta_deg_c": 25
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_VDS_TRANS",
+      "device_id": "GNP1150TCA-Z",
+      "name": "vds",
+      "value": 750,
+      "unit": "volt",
+      "original_value_text": "750 V",
+      "value_type": "max",
+      "rating_kind": "transient",
+      "conditions": {
+        "ta_deg_c": 25,
+        "pulse_width_s": 1e-06,
+        "cumulated_stress_time_s_lt": 36000
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_BR",
+      "device_id": "GNP1150TCA-Z",
+      "name": "vds_breakdown",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V (Min.)",
+      "value_type": "min",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "vgs_v": 0,
+        "tj_deg_c": 25,
+        "id_a": null
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_ID_25",
+      "device_id": "GNP1150TCA-Z",
+      "name": "id",
+      "value": 11,
+      "unit": "ampere",
+      "original_value_text": "11 A",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tc_deg_c": 25,
+        "current_limit_basis": "Limited and calculated by maximum temperature allowed"
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_ID_125",
+      "device_id": "GNP1150TCA-Z",
+      "name": "id",
+      "value": 5,
+      "unit": "ampere",
+      "original_value_text": "5 A",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tc_deg_c": 125,
+        "current_limit_basis": "Limited and calculated by maximum temperature allowed"
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_TJ_MIN",
+      "device_id": "GNP1150TCA-Z",
+      "name": "tj",
+      "value": null,
+      "unit": "degree_Celsius",
+      "original_value_text": "Junction temperature: 150 °C only",
+      "value_type": "min",
+      "rating_kind": "continuous",
+      "conditions": {
+        "ta_deg_c": 25
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_TJ_MAX",
+      "device_id": "GNP1150TCA-Z",
+      "name": "tj",
+      "value": 150,
+      "unit": "degree_Celsius",
+      "original_value_text": "150 °C",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "ta_deg_c": 25
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_RDS_5V_25_typ",
+      "device_id": "GNP1150TCA-Z",
+      "name": "rds_on",
+      "value": 0.155,
+      "unit": "ohm",
+      "original_value_text": "155 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tj_deg_c": 25,
+        "vgs_v": 5,
+        "id_a": 1.9,
+        "final_test_id_max_a": 1.9
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_RDS_5V_25_max",
+      "device_id": "GNP1150TCA-Z",
+      "name": "rds_on",
+      "value": 0.202,
+      "unit": "ohm",
+      "original_value_text": "202 mΩ (max)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tj_deg_c": 25,
+        "vgs_v": 5,
+        "id_a": 1.9,
+        "final_test_id_max_a": 1.9
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_RDS_5V_150_typ",
+      "device_id": "GNP1150TCA-Z",
+      "name": "rds_on",
+      "value": 0.388,
+      "unit": "ohm",
+      "original_value_text": "388 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tj_deg_c": 150,
+        "vgs_v": 5,
+        "id_a": 1.9,
+        "final_test_id_max_a": 1.9
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_RDS_5V_150_max",
+      "device_id": "GNP1150TCA-Z",
+      "name": "rds_on",
+      "value": null,
+      "unit": "ohm",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tj_deg_c": 150,
+        "vgs_v": 5,
+        "id_a": 1.9,
+        "final_test_id_max_a": 1.9
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_RDS_5p5V_25_typ",
+      "device_id": "GNP1150TCA-Z",
+      "name": "rds_on",
+      "value": 0.15,
+      "unit": "ohm",
+      "original_value_text": "150 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tj_deg_c": 25,
+        "vgs_v": 5.5,
+        "id_a": 1.9,
+        "final_test_id_max_a": 1.9
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_RDS_5p5V_25_max",
+      "device_id": "GNP1150TCA-Z",
+      "name": "rds_on",
+      "value": 0.195,
+      "unit": "ohm",
+      "original_value_text": "195 mΩ (max)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tj_deg_c": 25,
+        "vgs_v": 5.5,
+        "id_a": 1.9,
+        "final_test_id_max_a": 1.9
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_RDS_5p5V_150_typ",
+      "device_id": "GNP1150TCA-Z",
+      "name": "rds_on",
+      "value": 0.375,
+      "unit": "ohm",
+      "original_value_text": "375 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tj_deg_c": 150,
+        "vgs_v": 5.5,
+        "id_a": 1.9,
+        "final_test_id_max_a": 1.9
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_RDS_5p5V_150_max",
+      "device_id": "GNP1150TCA-Z",
+      "name": "rds_on",
+      "value": null,
+      "unit": "ohm",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "tj_deg_c": 150,
+        "vgs_v": 5.5,
+        "id_a": 1.9,
+        "final_test_id_max_a": 1.9
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_QG_TYP",
+      "device_id": "GNP1150TCA-Z",
+      "name": "qg",
+      "value": 2.7e-09,
+      "unit": "coulomb",
+      "original_value_text": "2.7 nC (Typ.)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "vds_v": 400,
+        "vgs_start_v": 0,
+        "vgs_end_v": 6,
+        "id_a": 5,
+        "test_mode": "pulsed"
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_QG_MAX",
+      "device_id": "GNP1150TCA-Z",
+      "name": "qg",
+      "value": null,
+      "unit": "coulomb",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "vds_v": 400,
+        "vgs_start_v": 0,
+        "vgs_end_v": 6,
+        "id_a": 5,
+        "test_mode": "pulsed"
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_QOSS_TYP",
+      "device_id": "GNP1150TCA-Z",
+      "name": "qoss",
+      "value": 1.85e-08,
+      "unit": "coulomb",
+      "original_value_text": "18.5 nC (Typ.)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "vgs_v": 0,
+        "vds_end_v": 400,
+        "vds_start_v": 0
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_QOSS_MAX",
+      "device_id": "GNP1150TCA-Z",
+      "name": "qoss",
+      "value": null,
+      "unit": "coulomb",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "ta_deg_c": 25,
+        "vgs_v": 0,
+        "vds_end_v": 400,
+        "vds_start_v": 0
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_VGS_MIN",
+      "device_id": "GNP1150TCA-Z",
+      "name": "vgs",
+      "value": -10,
+      "unit": "volt",
+      "original_value_text": "-10 V",
+      "value_type": "min",
+      "rating_kind": "continuous",
+      "conditions": {
+        "ta_deg_c": 25
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_VGS_MAX",
+      "device_id": "GNP1150TCA-Z",
+      "name": "vgs",
+      "value": 6,
+      "unit": "volt",
+      "original_value_text": "6 V",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "ta_deg_c": 25
+      },
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_DRIVE_MIN",
+      "device_id": "GNP1150TCA-Z",
+      "name": "vgs",
+      "value": null,
+      "unit": "volt",
+      "original_value_text": "No recommended drive range in reviewed ratings",
+      "value_type": "min",
+      "rating_kind": "recommended",
+      "conditions": {},
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP1150TCA-Z_DRIVE_MAX",
+      "device_id": "GNP1150TCA-Z",
+      "name": "vgs",
+      "value": null,
+      "unit": "volt",
+      "original_value_text": "No recommended drive range in reviewed ratings",
+      "value_type": "max",
+      "rating_kind": "recommended",
+      "conditions": {},
+      "evidence_id": "GNP1150TCA-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    }
+  ],
+  "review_status": "approved",
+  "review_notes": "器件参数和工况对应登记的固定版本及物理页。"
+}

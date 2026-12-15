@@ -1,0 +1,44 @@
+[
+  {
+    "claim_id": "AN152548_LLC_ZVS",
+    "text": "在文中所述半桥LLC条件下，实现ZVS需要足够的励磁电流和死区时间，以完成相关寄生电容的充放电；应结合工作点考虑Qoss。",
+    "scope": "半桥LLC的软开关过程；文中近似关系使用400 V母线及励磁电流源近似。",
+    "evidence_ids": [
+      "AN152548_LLC_ZVS_EV"
+    ],
+    "forbidden_inferences": [
+      "不得推出六器件的精确参数",
+      "不得仅凭Qg或Qoss宣布总损耗最低/效率最高",
+      "不得将文中特定拓扑或仿真结果当作本项目硬件验证"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "claim_id": "AN152548_QOSS_TRANSITION",
+    "text": "在文中所述cycloconverter情境下，较低Qoss有利于缩短达到ZVS的漏源电压转换时间，尤其在谐振电流较小时值得关注。",
+    "scope": "第2.3节cycloconverter示例及其仿真条件。",
+    "evidence_ids": [
+      "AN152548_QOSS_TRANSITION_EV"
+    ],
+    "forbidden_inferences": [
+      "不得推出六器件的精确参数",
+      "不得仅凭Qg或Qoss宣布总损耗最低/效率最高",
+      "不得将文中特定拓扑或仿真结果当作本项目硬件验证"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "claim_id": "AN152548_QG_CONTEXT",
+    "text": "文中将Qgd和总Qg与开关速度及开关损耗联系起来；cycloconverter即使通常软开关，也可能因桥间移相出现非零电流关断，因此仍需关注关断过程。",
+    "scope": "cycloconverter桥间移相调制情境；不是任意器件排序规律。",
+    "evidence_ids": [
+      "AN152548_QG_CONTEXT_EV"
+    ],
+    "forbidden_inferences": [
+      "不得推出六器件的精确参数",
+      "不得仅凭Qg或Qoss宣布总损耗最低/效率最高",
+      "不得将文中特定拓扑或仿真结果当作本项目硬件验证"
+    ],
+    "review_status": "approved"
+  }
+]

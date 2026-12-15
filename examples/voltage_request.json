@@ -1,0 +1,17 @@
+{
+  "raw_text": "400 V 母线，必须选择连续漏源耐压等级至少 651 V 的 GaN；不能用瞬态或脉冲耐压代替。",
+  "input_source": "manual",
+  "hard_constraints": [
+    {
+      "constraint_id": "vds_min",
+      "field": "device_vds_rating_min_v",
+      "operator": ">=",
+      "value": 651,
+      "unit": "V",
+      "source_span": "连续漏源耐压等级至少 651 V"
+    }
+  ],
+  "operating_context": {
+    "bus_voltage_v": 400
+  }
+}

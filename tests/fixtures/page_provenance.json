@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "pages": ["SYN page one", "SYN page two"],
+  "document": {
+    "document_id": "SYN_document",
+    "source_type": "datasheet",
+    "manufacturer": "Infineon",
+    "device_ids": ["SYN_A"],
+    "title": "SYN synthetic page provenance fixture",
+    "revision": "synthetic",
+    "revision_date": null,
+    "official_url": "https://www.infineon.com/synthetic-not-a-source",
+    "download_url": "https://www.infineon.com/synthetic-not-a-source",
+    "local_path": "SYN_document.pdf",
+    "page_count": 2,
+    "downloaded_at": "2026-09-14T00:00:00Z",
+    "review_status": "pending",
+    "review_notes": "synthetic: true; 仅测试 PDF 页处理，不是器件事实"
+  }
+}

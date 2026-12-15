@@ -1,0 +1,600 @@
+{
+  "GNP1150TCA-Z": {
+    "pdf": "data/raw/datasheets/GNP1150TCA-Z__rev_006__bfc83b32.pdf",
+    "sha256": "bfc83b3208364c76730183efa52fc0dac964f8cd31e0d90f32f85cd11a4c1e4f",
+    "revision": "006",
+    "pages": {
+      "voltage": [
+        1
+      ],
+      "id": [
+        1,
+        4
+      ],
+      "junction": [
+        1
+      ],
+      "package": [
+        1
+      ],
+      "cooling": [
+        1
+      ],
+      "resistance": [
+        2,
+        4
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 11,
+      "125": 5
+    },
+    "package": "DFN8080AK",
+    "cooling": null,
+    "tj_range_C": [
+      null,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "VGS=5 V",
+        "id_A": 1.9,
+        "25C_typ_mohm": 155,
+        "25C_max_mohm": 202,
+        "150C_typ_mohm": 388,
+        "150C_max_mohm": null
+      },
+      {
+        "drive": "VGS=5.5 V",
+        "id_A": 1.9,
+        "25C_typ_mohm": 150,
+        "25C_max_mohm": 195,
+        "150C_typ_mohm": 375,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "GNP2050TD-Z": {
+    "pdf": "data/raw/datasheets/GNP2050TD-Z__rev_001__512a6c2e.pdf",
+    "sha256": "512a6c2eaf4078f2a59503c080c9acb3d5b8cd7aa907cc994f196f8e642480ba",
+    "revision": "001",
+    "pages": {
+      "voltage": [
+        2
+      ],
+      "id": [
+        2
+      ],
+      "junction": [
+        2
+      ],
+      "package": [
+        1
+      ],
+      "cooling": [
+        1,
+        2
+      ],
+      "resistance": [
+        3
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 31.5,
+      "125": 14.1
+    },
+    "package": "TOLL-8N",
+    "cooling": null,
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "VGS=5 V",
+        "id_A": 12,
+        "25C_typ_mohm": 52,
+        "25C_max_mohm": 73,
+        "150C_typ_mohm": 120,
+        "150C_max_mohm": null
+      },
+      {
+        "drive": "VGS=6 V",
+        "id_A": 12,
+        "25C_typ_mohm": 50,
+        "25C_max_mohm": 70,
+        "150C_typ_mohm": 115,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "GNP2070TD-Z": {
+    "pdf": "data/raw/datasheets/GNP2070TD-Z__rev_002__6fb3794b.pdf",
+    "sha256": "6fb3794b376f4cdbb9090dfec5be45f943b755e8cd112201db9dc7e383c9d54e",
+    "revision": "002",
+    "pages": {
+      "voltage": [
+        2
+      ],
+      "id": [
+        2
+      ],
+      "junction": [
+        2
+      ],
+      "package": [
+        1
+      ],
+      "cooling": [
+        1,
+        2
+      ],
+      "resistance": [
+        3
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 26.6,
+      "125": 13.3
+    },
+    "package": "TOLL-8N",
+    "cooling": null,
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "VGS=5 V",
+        "id_A": 8,
+        "25C_typ_mohm": 73,
+        "25C_max_mohm": 102,
+        "150C_typ_mohm": 168,
+        "150C_max_mohm": null
+      },
+      {
+        "drive": "VGS=6 V",
+        "id_A": 8,
+        "25C_typ_mohm": 70,
+        "25C_max_mohm": 98,
+        "150C_typ_mohm": 161,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "GS66502B": {
+    "pdf": "data/raw/datasheets/GS66502B__rev_200402__3c238b75.pdf",
+    "sha256": "3c238b75fb747e6f65d9b3fa44f806c5a0ee48ca787efcf1a01c867c54c3c877",
+    "revision": "200402",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        2,
+        3
+      ],
+      "cooling": [
+        2,
+        3
+      ],
+      "resistance": [
+        4
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 7.5,
+      "100": 6.3
+    },
+    "package": "GaNPX",
+    "cooling": "bottom_side",
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "VGS=6 V",
+        "id_A": 2.25,
+        "25C_typ_mohm": 200,
+        "25C_max_mohm": 260,
+        "150C_typ_mohm": 516,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "GS66508T": {
+    "pdf": "data/raw/datasheets/GS66508T__rev_200402__d7bcf89c.pdf",
+    "sha256": "d7bcf89cad1108e085e59df7178f5aa79ff98c73cbae2274268d63a099702c0b",
+    "revision": "200402",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        2,
+        3
+      ],
+      "cooling": [
+        2,
+        3
+      ],
+      "resistance": [
+        4
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 30,
+      "100": 25
+    },
+    "package": "GaNPX",
+    "cooling": "top_side",
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "VGS=6 V",
+        "id_A": 9,
+        "25C_typ_mohm": 50,
+        "25C_max_mohm": 63,
+        "150C_typ_mohm": 129,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "GS66516T": {
+    "pdf": "data/raw/datasheets/GS66516T__rev_210727__00795e95.pdf",
+    "sha256": "00795e9590edea2583bf0728770091019aba13f38aa09107fc60efd97abb9200",
+    "revision": "210727",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        2,
+        3
+      ],
+      "cooling": [
+        2,
+        3
+      ],
+      "resistance": [
+        4
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 60,
+      "100": 47
+    },
+    "package": "GaNPX",
+    "cooling": "top_side",
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "VGS=6 V",
+        "id_A": 18,
+        "25C_typ_mohm": 25,
+        "25C_max_mohm": 32,
+        "150C_typ_mohm": 65,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "IGLT65R055D2": {
+    "pdf": "data/raw/datasheets/IGLT65R055D2__rev_1.1__ae4ff089.pdf",
+    "sha256": "ae4ff0898201a71dfb479e14ca1f216fecb62f7873e595b2d3755ae833c44aa8",
+    "revision": "1.1",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3,
+        4
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        1,
+        14
+      ],
+      "cooling": [
+        1,
+        14
+      ],
+      "resistance": [
+        6
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 31
+    },
+    "package": "PG-HDSOP-16",
+    "cooling": "top_side",
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "IG=26 mA",
+        "id_A": 7.9,
+        "25C_typ_mohm": 55,
+        "25C_max_mohm": 66,
+        "150C_typ_mohm": 120,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "IGLT65R110D2": {
+    "pdf": "data/raw/datasheets/IGLT65R110D2__rev_1.1__e355ee79.pdf",
+    "sha256": "e355ee7901700cb27730e00c7d6e0cd51cba1238260a0f894f1f30525ef13efc",
+    "revision": "1.1",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3,
+        4
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        1,
+        14
+      ],
+      "cooling": [
+        1,
+        14
+      ],
+      "resistance": [
+        6
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 15
+    },
+    "package": "PG-HDSOP-16",
+    "cooling": "top_side",
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "IG=13 mA",
+        "id_A": 4,
+        "25C_typ_mohm": 110,
+        "25C_max_mohm": 140,
+        "150C_typ_mohm": 240,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "IGOT65R055D2": {
+    "pdf": "data/raw/datasheets/IGOT65R055D2__rev_1.1__4e329a02.pdf",
+    "sha256": "4e329a02bcffc94be3d9206664b181c3164924dd6e0f4b8b4974eeb5e03ab0e9",
+    "revision": "1.1",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3,
+        4
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        1,
+        14
+      ],
+      "cooling": [
+        1,
+        14
+      ],
+      "resistance": [
+        6
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 29
+    },
+    "package": "PG-DSO-20",
+    "cooling": "top_side",
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "IG=26 mA",
+        "id_A": 7.9,
+        "25C_typ_mohm": 55,
+        "25C_max_mohm": 66,
+        "150C_typ_mohm": 120,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "IGT65R025D2": {
+    "pdf": "data/raw/datasheets/IGT65R025D2__rev_1.1__035033e3.pdf",
+    "sha256": "035033e3c01776f2ba1c4c44840d90d3abbb055321b32113820dfefbfc19cce7",
+    "revision": "1.1",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3,
+        4
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        1,
+        14
+      ],
+      "cooling": [
+        1,
+        14
+      ],
+      "resistance": [
+        6
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 70
+    },
+    "package": "PG-HSOF-8",
+    "cooling": null,
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "IG=60 mA",
+        "id_A": 18,
+        "25C_typ_mohm": 25,
+        "25C_max_mohm": 30,
+        "150C_typ_mohm": 53,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "IGT65R055D2": {
+    "pdf": "data/raw/datasheets/IGT65R055D2__rev_1.1__d2b418f1.pdf",
+    "sha256": "d2b418f11dd7b708d87a12372047e561a9a4a537e74e4c62f11b252e4d286645",
+    "revision": "1.1",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3,
+        4
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        1,
+        14
+      ],
+      "cooling": [
+        1,
+        14
+      ],
+      "resistance": [
+        6
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 31
+    },
+    "package": "PG-HSOF-8",
+    "cooling": null,
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "IG=26 mA",
+        "id_A": 7.9,
+        "25C_typ_mohm": 55,
+        "25C_max_mohm": 66,
+        "150C_typ_mohm": 120,
+        "150C_max_mohm": null
+      }
+    ]
+  },
+  "IGT65R140D2": {
+    "pdf": "data/raw/datasheets/IGT65R140D2__rev_1.1__b6045bcf.pdf",
+    "sha256": "b6045bcff8674b2ddd849f67b96d3dce2891141945d743e904b823c452b3a48f",
+    "revision": "1.1",
+    "pages": {
+      "voltage": [
+        3
+      ],
+      "id": [
+        3,
+        4
+      ],
+      "junction": [
+        3
+      ],
+      "package": [
+        1,
+        14
+      ],
+      "cooling": [
+        1,
+        14
+      ],
+      "resistance": [
+        6
+      ]
+    },
+    "continuous_vds_V": 650,
+    "rated_id_A_at_Tc_C": {
+      "25": 13
+    },
+    "package": "PG-HSOF-8",
+    "cooling": null,
+    "tj_range_C": [
+      -55,
+      150
+    ],
+    "rds_rows": [
+      {
+        "drive": "IG=10 mA",
+        "id_A": 3.1,
+        "25C_typ_mohm": 140,
+        "25C_max_mohm": 170,
+        "150C_typ_mohm": 300,
+        "150C_max_mohm": null
+      }
+    ]
+  }
+}

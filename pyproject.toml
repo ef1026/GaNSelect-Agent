@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ganselect-agent"
+version = "0.1.0"
+description = "资料约束、工况感知的 GaN 器件选型实验"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pydantic>=2,<3",
+    "pymupdf>=1.24,<2",
+    "pint>=0.24,<1",
+    "pyyaml>=6,<7",
+    "rank-bm25>=0.2.2,<0.3",
+    "pydantic-ai-slim[openai]>=1,<2",
+    "python-dotenv>=1,<2",
+    "httpx>=0.28,<0.29",
+    "streamlit>=1.64.0",
+]
+
+[project.scripts]
+ganselect = "ganselect.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ganselect"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["corpus: 使用本地真实 PDF，不代表人工审核通过"]

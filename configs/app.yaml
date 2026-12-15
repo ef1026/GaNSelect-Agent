@@ -1,0 +1,8 @@
+provider: x_era
+base_url: https://newapi.x-era.com/v1
+model: deepseek-flash
+thinking_mode: disabled
+parser_request_limit: 3
+parser_retries: 2
+timeout_seconds: 60
+max_output_tokens: 4096

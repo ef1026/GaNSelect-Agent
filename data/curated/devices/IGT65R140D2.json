@@ -1,0 +1,442 @@
+{
+  "synthetic": false,
+  "device_id": "IGT65R140D2",
+  "manufacturer": "Infineon",
+  "technology_family": "CoolGaN G5",
+  "package_code": "PG-HSOF-8",
+  "cooling_type": null,
+  "evidence_ids": {
+    "technology_family": [
+      "IGT65R140D2_EV_PACKAGE"
+    ],
+    "package_code": [
+      "IGT65R140D2_EV_PACKAGE",
+      "IGT65R140D2_EV_OUTLINE"
+    ],
+    "derating_review_context": [
+      "IGT65R140D2_EV_RATINGS"
+    ],
+    "cooling_review_context": [
+      "IGT65R140D2_EV_PACKAGE",
+      "IGT65R140D2_EV_OUTLINE",
+      "IGT65R140D2_EV_THERMAL"
+    ]
+  },
+  "missing_fields": {
+    "cooling_type": "not_reviewed"
+  },
+  "parameters": [
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_RDS_TYP_25",
+      "device_id": "IGT65R140D2",
+      "name": "rds_on",
+      "value": 0.14,
+      "unit": "ohm",
+      "original_value_text": "0.140 Ω (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "ig_a": 0.01,
+        "id_a": 3.1,
+        "vgs_v": null
+      },
+      "evidence_id": "IGT65R140D2_EV_ELECTRICAL",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_RDS_MAX_25",
+      "device_id": "IGT65R140D2",
+      "name": "rds_on",
+      "value": 0.17,
+      "unit": "ohm",
+      "original_value_text": "0.170 Ω (max)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "ig_a": 0.01,
+        "id_a": 3.1,
+        "vgs_v": null
+      },
+      "evidence_id": "IGT65R140D2_EV_ELECTRICAL",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_RDS_TYP_150",
+      "device_id": "IGT65R140D2",
+      "name": "rds_on",
+      "value": 0.3,
+      "unit": "ohm",
+      "original_value_text": "0.300 Ω (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 150.0,
+        "ig_a": 0.01,
+        "id_a": 3.1,
+        "vgs_v": null
+      },
+      "evidence_id": "IGT65R140D2_EV_ELECTRICAL",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_RDS_MAX_150",
+      "device_id": "IGT65R140D2",
+      "name": "rds_on",
+      "value": null,
+      "unit": "ohm",
+      "original_value_text": "- (Max., Tj=150°C)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 150.0,
+        "ig_a": 0.01,
+        "id_a": 3.1,
+        "vgs_v": null
+      },
+      "evidence_id": "IGT65R140D2_EV_ELECTRICAL",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_VDS_CONT",
+      "device_id": "IGT65R140D2",
+      "name": "vds",
+      "value": 650.0,
+      "unit": "volt",
+      "original_value_text": "650 V (Max.)",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "vgs_v": 0.0,
+        "derating_reference": "JEDEC JEP198"
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_VDS_TRANS",
+      "device_id": "IGT65R140D2",
+      "name": "vds",
+      "value": 900.0,
+      "unit": "volt",
+      "original_value_text": "900 V (Max.)",
+      "value_type": "max",
+      "rating_kind": "transient",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "duty_cycle_lt": 0.01,
+        "pulse_width_s_lt": 1e-06,
+        "pulse_count": 1000000.0,
+        "vgs_v": null
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_VDS_PULSED_25",
+      "device_id": "IGT65R140D2",
+      "name": "vds",
+      "value": 750.0,
+      "unit": "volt",
+      "original_value_text": "750 V (Max.)",
+      "value_type": "max",
+      "rating_kind": "pulsed",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "vgs_v_le": 0.0,
+        "cumulated_stress_time_s_le": 36000.0
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_VDS_PULSED_125",
+      "device_id": "IGT65R140D2",
+      "name": "vds",
+      "value": 750.0,
+      "unit": "volt",
+      "original_value_text": "750 V (Max.)",
+      "value_type": "max",
+      "rating_kind": "pulsed",
+      "conditions": {
+        "tj_deg_c": 125.0,
+        "vgs_v_le": 0.0,
+        "cumulated_stress_time_s_le": 3600.0
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_VDS_SURGE",
+      "device_id": "IGT65R140D2",
+      "name": "vds_surge",
+      "value": 750.0,
+      "unit": "volt",
+      "original_value_text": "750 V (Max.)",
+      "value_type": "max",
+      "rating_kind": "pulsed",
+      "conditions": {
+        "dc_bus_voltage_v": 700.0,
+        "turn_off_vds_pulse_v": 750.0,
+        "turn_on_id_pulse_a": 10.0,
+        "frequency_hz_le": 100000.0,
+        "tj_deg_c": 105.0,
+        "stress_time_s_le": 100.0,
+        "pulse_count": 10000000.0
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_ID_CONT",
+      "device_id": "IGT65R140D2",
+      "name": "id",
+      "value": 13.0,
+      "unit": "ampere",
+      "original_value_text": "13 A (Max.)",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25.0,
+        "tj_deg_c": 150.0,
+        "tj_condition": "Tj = Tj,max",
+        "duty_cycle_le": 0.75,
+        "limitation": "Limited by Tj,max; footnote 1 on PDF page 4"
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_ID_PULSE_MIN_25",
+      "device_id": "IGT65R140D2",
+      "name": "id",
+      "value": -23.0,
+      "unit": "ampere",
+      "original_value_text": "-23 A (min)",
+      "value_type": "min",
+      "rating_kind": "pulsed",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "ig_a": 0.01,
+        "diagram_reference": "3, 5",
+        "production_test": "Defined by design. Not subject to production test."
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_ID_PULSE_MAX_25",
+      "device_id": "IGT65R140D2",
+      "name": "id",
+      "value": 23.0,
+      "unit": "ampere",
+      "original_value_text": "23 A (max)",
+      "value_type": "max",
+      "rating_kind": "pulsed",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "ig_a": 0.01,
+        "diagram_reference": "3, 5",
+        "production_test": "Defined by design. Not subject to production test."
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_ID_PULSE_MIN_125",
+      "device_id": "IGT65R140D2",
+      "name": "id",
+      "value": -14.0,
+      "unit": "ampere",
+      "original_value_text": "-14 A (min)",
+      "value_type": "min",
+      "rating_kind": "pulsed",
+      "conditions": {
+        "tj_deg_c": 125.0,
+        "ig_a": 0.01,
+        "diagram_reference": "4, 6",
+        "production_test": "Defined by design. Not subject to production test."
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_ID_PULSE_MAX_125",
+      "device_id": "IGT65R140D2",
+      "name": "id",
+      "value": 14.0,
+      "unit": "ampere",
+      "original_value_text": "14 A (max)",
+      "value_type": "max",
+      "rating_kind": "pulsed",
+      "conditions": {
+        "tj_deg_c": 125.0,
+        "ig_a": 0.01,
+        "diagram_reference": "4, 6",
+        "production_test": "Defined by design. Not subject to production test."
+      },
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_TJ_MIN",
+      "device_id": "IGT65R140D2",
+      "name": "tj",
+      "value": -55.0,
+      "unit": "degree_Celsius",
+      "original_value_text": "-55 °C (min)",
+      "value_type": "min",
+      "rating_kind": "continuous",
+      "conditions": {},
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_TJ_MAX",
+      "device_id": "IGT65R140D2",
+      "name": "tj",
+      "value": 150.0,
+      "unit": "degree_Celsius",
+      "original_value_text": "150 °C (max)",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {},
+      "evidence_id": "IGT65R140D2_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_QG_TYP",
+      "device_id": "IGT65R140D2",
+      "name": "qg",
+      "value": 1.8e-09,
+      "unit": "coulomb",
+      "original_value_text": "1.8 nC (Typ.)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "temperature_source": "Section 3 default on PDF page 6",
+        "vgs_start_v": 0.0,
+        "vgs_end_v": 3.0,
+        "vds_v": 400.0,
+        "id_a": 3.1,
+        "production_test": "Defined by design. Not subject to production test."
+      },
+      "evidence_id": "IGT65R140D2_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_QOSS_TYP",
+      "device_id": "IGT65R140D2",
+      "name": "qoss",
+      "value": 1.4e-08,
+      "unit": "coulomb",
+      "original_value_text": "14 nC (Typ.)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25.0,
+        "vds_start_v": 0.0,
+        "vds_end_v": 400.0,
+        "vgs_v": null,
+        "production_test": "Defined by design. Not subject to production test."
+      },
+      "evidence_id": "IGT65R140D2_EV_ELECTRICAL",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_RTH_JC",
+      "device_id": "IGT65R140D2",
+      "name": "rth_jc",
+      "value": 2.7,
+      "unit": "kelvin / watt",
+      "original_value_text": "2.7 °C/W (Max.)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "thermal_path": "junction-case",
+        "mounting": null
+      },
+      "evidence_id": "IGT65R140D2_EV_THERMAL",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_RTH_JA_MIN_FOOTPRINT",
+      "device_id": "IGT65R140D2",
+      "name": "rth_ja",
+      "value": 86.0,
+      "unit": "kelvin / watt",
+      "original_value_text": "86 °C/W (Max.)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "thermal_path": "junction-ambient",
+        "mounting": "Device on PCB, minimum footprint"
+      },
+      "evidence_id": "IGT65R140D2_EV_THERMAL",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IGT65R140D2_RTH_JA_SMD",
+      "device_id": "IGT65R140D2",
+      "name": "rth_ja",
+      "value": 62.0,
+      "unit": "kelvin / watt",
+      "original_value_text": "62 °C/W (Max.)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "thermal_path": "junction-ambient",
+        "mounting": "Device on 40 mm*40 mm*1.5 mm epoxy PCB FR4 with 6 cm² (one layer, 70 μm thickness) copper area for tab (source) connection and cooling. PCB is vertical without air stream cooling."
+      },
+      "evidence_id": "IGT65R140D2_EV_THERMAL",
+      "review_status": "approved",
+      "missing_reason": null
+    }
+  ],
+  "review_status": "approved",
+  "review_notes": "散热面按封面和机械图核对，缺失值保留 null。未将降额建议用作跨器件统一规则。"
+}

@@ -1,0 +1,1582 @@
+[
+  {
+    "id": "H01",
+    "input_text": "415 V 母线，筛选 GaN；只接受 TOLL-8N 封装；Tc=125°C 时，手册额定连续电流至少 14 A。",
+    "request": {
+      "raw_text": "415 V 母线，筛选 GaN；只接受 TOLL-8N 封装；Tc=125°C 时，手册额定连续电流至少 14 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "TOLL-8N",
+          "operator": "==",
+          "source_span": "只接受 TOLL-8N 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 14,
+          "operator": ">=",
+          "source_span": "Tc=125°C 时，手册额定连续电流至少 14 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 125
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 415
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "input_text": "415 V 母线，筛选 GaN；只接受 DFN8080AK 封装；Tc=125°C 时，手册额定连续电流至少 5 A。",
+    "request": {
+      "raw_text": "415 V 母线，筛选 GaN；只接受 DFN8080AK 封装；Tc=125°C 时，手册额定连续电流至少 5 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "DFN8080AK",
+          "operator": "==",
+          "source_span": "只接受 DFN8080AK 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 5,
+          "operator": ">=",
+          "source_span": "Tc=125°C 时，手册额定连续电流至少 5 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 125
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 415
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "input_text": "415 V 母线，筛选 GaN；只接受 GaNPX 封装；Tc=100°C 时，手册额定连续电流至少 45 A。",
+    "request": {
+      "raw_text": "415 V 母线，筛选 GaN；只接受 GaNPX 封装；Tc=100°C 时，手册额定连续电流至少 45 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "GaNPX",
+          "operator": "==",
+          "source_span": "只接受 GaNPX 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 45,
+          "operator": ">=",
+          "source_span": "Tc=100°C 时，手册额定连续电流至少 45 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 100
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 415
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "input_text": "415 V 母线，筛选 GaN；只接受 PG-HSOF-8 封装；Tc=25°C 时，手册额定连续电流至少 65 A。",
+    "request": {
+      "raw_text": "415 V 母线，筛选 GaN；只接受 PG-HSOF-8 封装；Tc=25°C 时，手册额定连续电流至少 65 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "PG-HSOF-8",
+          "operator": "==",
+          "source_span": "只接受 PG-HSOF-8 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 65,
+          "operator": ">=",
+          "source_span": "Tc=25°C 时，手册额定连续电流至少 65 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 25
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 415
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "input_text": "415 V 母线，筛选 GaN；只接受 PG-DSO-20 封装；Tc=100°C 时，手册额定连续电流至少 20 A。",
+    "request": {
+      "raw_text": "415 V 母线，筛选 GaN；只接受 PG-DSO-20 封装；Tc=100°C 时，手册额定连续电流至少 20 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "PG-DSO-20",
+          "operator": "==",
+          "source_span": "只接受 PG-DSO-20 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 20,
+          "operator": ">=",
+          "source_span": "Tc=100°C 时，手册额定连续电流至少 20 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 100
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 415
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "input_text": "405 V 母线，筛选 GaN；必须顶面散热；Tc=100°C 时，手册额定连续电流至少 25 A。",
+    "request": {
+      "raw_text": "405 V 母线，筛选 GaN；必须顶面散热；Tc=100°C 时，手册额定连续电流至少 25 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "top_side",
+          "operator": "==",
+          "source_span": "必须顶面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 25,
+          "operator": ">=",
+          "source_span": "Tc=100°C 时，手册额定连续电流至少 25 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 100
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 405
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "input_text": "405 V 母线，筛选 GaN；必须底面散热；Tc=100°C 时，手册额定连续电流至少 6.4 A。",
+    "request": {
+      "raw_text": "405 V 母线，筛选 GaN；必须底面散热；Tc=100°C 时，手册额定连续电流至少 6.4 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "bottom_side",
+          "operator": "==",
+          "source_span": "必须底面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 6.4,
+          "operator": ">=",
+          "source_span": "Tc=100°C 时，手册额定连续电流至少 6.4 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 100
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 405
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "input_text": "405 V 母线，筛选 GaN；必须底面散热；Tc=25°C 时，手册额定连续电流至少 7.5 A。",
+    "request": {
+      "raw_text": "405 V 母线，筛选 GaN；必须底面散热；Tc=25°C 时，手册额定连续电流至少 7.5 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "bottom_side",
+          "operator": "==",
+          "source_span": "必须底面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 7.5,
+          "operator": ">=",
+          "source_span": "Tc=25°C 时，手册额定连续电流至少 7.5 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 25
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 405
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "input_text": "405 V 母线，筛选 GaN；必须顶面散热；Tc=125°C 时，手册额定连续电流至少 14 A。",
+    "request": {
+      "raw_text": "405 V 母线，筛选 GaN；必须顶面散热；Tc=125°C 时，手册额定连续电流至少 14 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "top_side",
+          "operator": "==",
+          "source_span": "必须顶面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 14,
+          "operator": ">=",
+          "source_span": "Tc=125°C 时，手册额定连续电流至少 14 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 125
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 405
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "input_text": "405 V 母线，筛选 GaN；必须双面散热；Tc=25°C 时，手册额定连续电流至少 28 A。",
+    "request": {
+      "raw_text": "405 V 母线，筛选 GaN；必须双面散热；Tc=25°C 时，手册额定连续电流至少 28 A。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "dual_side",
+          "operator": "==",
+          "source_span": "必须双面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rated_id",
+          "value": 28,
+          "operator": ">=",
+          "source_span": "Tc=25°C 时，手册额定连续电流至少 28 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 25
+          },
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 405
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "id"
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "input_text": "385 V 母线，筛选 GaN；只接受 GaNPX 封装；Tj=25°C、ID=9 A、VGS=6 V 时，导通电阻最大值不超过 63 mΩ。",
+    "request": {
+      "raw_text": "385 V 母线，筛选 GaN；只接受 GaNPX 封装；Tj=25°C、ID=9 A、VGS=6 V 时，导通电阻最大值不超过 63 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "GaNPX",
+          "operator": "==",
+          "source_span": "只接受 GaNPX 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rds_on",
+          "value": 63,
+          "operator": "<=",
+          "source_span": "Tj=25°C、ID=9 A、VGS=6 V 时，导通电阻最大值不超过 63 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 25,
+            "id_a": 9,
+            "vgs_v": 6
+          },
+          "value_type": "max",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 385
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "input_text": "385 V 母线，筛选 GaN；只接受 TOLL-8N 封装；Tj=150°C、ID=12 A、VGS=5 V 时，导通电阻典型值不超过 120 mΩ。",
+    "request": {
+      "raw_text": "385 V 母线，筛选 GaN；只接受 TOLL-8N 封装；Tj=150°C、ID=12 A、VGS=5 V 时，导通电阻典型值不超过 120 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "TOLL-8N",
+          "operator": "==",
+          "source_span": "只接受 TOLL-8N 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rds_on",
+          "value": 120,
+          "operator": "<=",
+          "source_span": "Tj=150°C、ID=12 A、VGS=5 V 时，导通电阻典型值不超过 120 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 150,
+            "id_a": 12,
+            "vgs_v": 5
+          },
+          "value_type": "typ",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 385
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "input_text": "385 V 母线，筛选 GaN；只接受 DFN8080AK 封装；Tj=25°C、ID=1.9 A、VGS=5.5 V 时，导通电阻最大值不超过 194 mΩ。",
+    "request": {
+      "raw_text": "385 V 母线，筛选 GaN；只接受 DFN8080AK 封装；Tj=25°C、ID=1.9 A、VGS=5.5 V 时，导通电阻最大值不超过 194 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "DFN8080AK",
+          "operator": "==",
+          "source_span": "只接受 DFN8080AK 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rds_on",
+          "value": 194,
+          "operator": "<=",
+          "source_span": "Tj=25°C、ID=1.9 A、VGS=5.5 V 时，导通电阻最大值不超过 194 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 25,
+            "id_a": 1.9,
+            "vgs_v": 5.5
+          },
+          "value_type": "max",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 385
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "input_text": "385 V 母线，筛选 GaN；只接受 PG-HSOF-8 封装；Tj=150°C、ID=18 A、IG=60 mA 时，导通电阻最大值不超过 60 mΩ。",
+    "request": {
+      "raw_text": "385 V 母线，筛选 GaN；只接受 PG-HSOF-8 封装；Tj=150°C、ID=18 A、IG=60 mA 时，导通电阻最大值不超过 60 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "PG-HSOF-8",
+          "operator": "==",
+          "source_span": "只接受 PG-HSOF-8 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rds_on",
+          "value": 60,
+          "operator": "<=",
+          "source_span": "Tj=150°C、ID=18 A、IG=60 mA 时，导通电阻最大值不超过 60 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 150,
+            "id_a": 18,
+            "ig_a": 0.06
+          },
+          "value_type": "max",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 385
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "input_text": "385 V 母线，筛选 GaN；只接受 PG-HDSOP-16 封装；Tj=25°C、ID=4 A、IG=13 mA 时，导通电阻最大值不超过 139 mΩ。",
+    "request": {
+      "raw_text": "385 V 母线，筛选 GaN；只接受 PG-HDSOP-16 封装；Tj=25°C、ID=4 A、IG=13 mA 时，导通电阻最大值不超过 139 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "PG-HDSOP-16",
+          "operator": "==",
+          "source_span": "只接受 PG-HDSOP-16 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "rds_on",
+          "value": 139,
+          "operator": "<=",
+          "source_span": "Tj=25°C、ID=4 A、IG=13 mA 时，导通电阻最大值不超过 139 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 25,
+            "id_a": 4,
+            "ig_a": 0.013
+          },
+          "value_type": "max",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 385
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "input_text": "365 V 母线，筛选 GaN；必须底面散热；最低工作结温不高于 -55°C。",
+    "request": {
+      "raw_text": "365 V 母线，筛选 GaN；必须底面散热；最低工作结温不高于 -55°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "bottom_side",
+          "operator": "==",
+          "source_span": "必须底面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_min",
+          "value": -55,
+          "operator": "<=",
+          "source_span": "最低工作结温不高于 -55°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 365
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "input_text": "365 V 母线，筛选 GaN；必须顶面散热；最低工作结温不高于 -56°C。",
+    "request": {
+      "raw_text": "365 V 母线，筛选 GaN；必须顶面散热；最低工作结温不高于 -56°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "top_side",
+          "operator": "==",
+          "source_span": "必须顶面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_min",
+          "value": -56,
+          "operator": "<=",
+          "source_span": "最低工作结温不高于 -56°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 365
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H18",
+    "input_text": "365 V 母线，筛选 GaN；必须顶面散热；最高工作结温至少 150°C。",
+    "request": {
+      "raw_text": "365 V 母线，筛选 GaN；必须顶面散热；最高工作结温至少 150°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "top_side",
+          "operator": "==",
+          "source_span": "必须顶面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_max",
+          "value": 150,
+          "operator": ">=",
+          "source_span": "最高工作结温至少 150°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 365
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H19",
+    "input_text": "365 V 母线，筛选 GaN；必须双面散热；最高工作结温至少 145°C。",
+    "request": {
+      "raw_text": "365 V 母线，筛选 GaN；必须双面散热；最高工作结温至少 145°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "dual_side",
+          "operator": "==",
+          "source_span": "必须双面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_max",
+          "value": 145,
+          "operator": ">=",
+          "source_span": "最高工作结温至少 145°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 365
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H20",
+    "input_text": "365 V 母线，筛选 GaN；必须底面散热；最高工作结温至少 151°C。",
+    "request": {
+      "raw_text": "365 V 母线，筛选 GaN；必须底面散热；最高工作结温至少 151°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "cooling_type",
+          "value": "bottom_side",
+          "operator": "==",
+          "source_span": "必须底面散热",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_max",
+          "value": 151,
+          "operator": ">=",
+          "source_span": "最高工作结温至少 151°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 365
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "cooling"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H21",
+    "input_text": "375 V 母线，筛选 GaN；Tc=125°C 时，手册额定连续电流至少 13 A；最低工作结温不高于 -55°C。",
+    "request": {
+      "raw_text": "375 V 母线，筛选 GaN；Tc=125°C 时，手册额定连续电流至少 13 A；最低工作结温不高于 -55°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rated_id",
+          "value": 13,
+          "operator": ">=",
+          "source_span": "Tc=125°C 时，手册额定连续电流至少 13 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 125
+          },
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_min",
+          "value": -55,
+          "operator": "<=",
+          "source_span": "最低工作结温不高于 -55°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 375
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "id"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H22",
+    "input_text": "375 V 母线，筛选 GaN；Tc=25°C 时，手册额定连续电流至少 11 A；最低工作结温不高于 -40°C。",
+    "request": {
+      "raw_text": "375 V 母线，筛选 GaN；Tc=25°C 时，手册额定连续电流至少 11 A；最低工作结温不高于 -40°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rated_id",
+          "value": 11,
+          "operator": ">=",
+          "source_span": "Tc=25°C 时，手册额定连续电流至少 11 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 25
+          },
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_min",
+          "value": -40,
+          "operator": "<=",
+          "source_span": "最低工作结温不高于 -40°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 375
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "id"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H23",
+    "input_text": "375 V 母线，筛选 GaN；Tc=100°C 时，手册额定连续电流至少 26 A；最高工作结温至少 150°C。",
+    "request": {
+      "raw_text": "375 V 母线，筛选 GaN；Tc=100°C 时，手册额定连续电流至少 26 A；最高工作结温至少 150°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rated_id",
+          "value": 26,
+          "operator": ">=",
+          "source_span": "Tc=100°C 时，手册额定连续电流至少 26 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 100
+          },
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_max",
+          "value": 150,
+          "operator": ">=",
+          "source_span": "最高工作结温至少 150°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 375
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "id"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H24",
+    "input_text": "375 V 母线，筛选 GaN；Tc=25°C 时，手册额定连续电流至少 15 A；最高工作结温至少 151°C。",
+    "request": {
+      "raw_text": "375 V 母线，筛选 GaN；Tc=25°C 时，手册额定连续电流至少 15 A；最高工作结温至少 151°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rated_id",
+          "value": 15,
+          "operator": ">=",
+          "source_span": "Tc=25°C 时，手册额定连续电流至少 15 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 25
+          },
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_max",
+          "value": 151,
+          "operator": ">=",
+          "source_span": "最高工作结温至少 151°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 375
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "id"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H25",
+    "input_text": "375 V 母线，筛选 GaN；Tc=85°C 时，手册额定连续电流至少 10 A；最低工作结温不高于 -55°C。",
+    "request": {
+      "raw_text": "375 V 母线，筛选 GaN；Tc=85°C 时，手册额定连续电流至少 10 A；最低工作结温不高于 -55°C。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rated_id",
+          "value": 10,
+          "operator": ">=",
+          "source_span": "Tc=85°C 时，手册额定连续电流至少 10 A",
+          "unit": "A",
+          "conditions": {
+            "tc_deg_c": 85
+          },
+          "constraint_id": "C1"
+        },
+        {
+          "field": "tj_min",
+          "value": -55,
+          "operator": "<=",
+          "source_span": "最低工作结温不高于 -55°C",
+          "unit": "degC",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 375
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "id"
+      },
+      {
+        "id": "C2",
+        "basis": "junction"
+      }
+    ]
+  },
+  {
+    "id": "H26",
+    "input_text": "520 V 母线，筛选 GaN；只接受 GaNPX 封装；母线不超过器件额定电压的 80%。",
+    "request": {
+      "raw_text": "520 V 母线，筛选 GaN；只接受 GaNPX 封装；母线不超过器件额定电压的 80%。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "GaNPX",
+          "operator": "==",
+          "source_span": "只接受 GaNPX 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "voltage_fraction",
+          "value": 80,
+          "operator": "<=",
+          "source_span": "母线不超过器件额定电压的 80%",
+          "unit": "percent",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 520
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "voltage"
+      }
+    ]
+  },
+  {
+    "id": "H27",
+    "input_text": "521 V 母线，筛选 GaN；只接受 TOLL-8N 封装；母线不超过器件额定电压的 80%。",
+    "request": {
+      "raw_text": "521 V 母线，筛选 GaN；只接受 TOLL-8N 封装；母线不超过器件额定电压的 80%。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "TOLL-8N",
+          "operator": "==",
+          "source_span": "只接受 TOLL-8N 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "voltage_fraction",
+          "value": 80,
+          "operator": "<=",
+          "source_span": "母线不超过器件额定电压的 80%",
+          "unit": "percent",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 521
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "voltage"
+      }
+    ]
+  },
+  {
+    "id": "H28",
+    "input_text": "455 V 母线，筛选 GaN；只接受 DFN8080AK 封装；母线不超过器件额定电压的 70%。",
+    "request": {
+      "raw_text": "455 V 母线，筛选 GaN；只接受 DFN8080AK 封装；母线不超过器件额定电压的 70%。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "DFN8080AK",
+          "operator": "==",
+          "source_span": "只接受 DFN8080AK 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "voltage_fraction",
+          "value": 70,
+          "operator": "<=",
+          "source_span": "母线不超过器件额定电压的 70%",
+          "unit": "percent",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 455
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "voltage"
+      }
+    ]
+  },
+  {
+    "id": "H29",
+    "input_text": "480 V 母线，筛选 GaN；只接受 PG-DSO-20 封装；母线不超过器件额定电压的 75%。",
+    "request": {
+      "raw_text": "480 V 母线，筛选 GaN；只接受 PG-DSO-20 封装；母线不超过器件额定电压的 75%。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "PG-DSO-20",
+          "operator": "==",
+          "source_span": "只接受 PG-DSO-20 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "voltage_fraction",
+          "value": 75,
+          "operator": "<=",
+          "source_span": "母线不超过器件额定电压的 75%",
+          "unit": "percent",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 480
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "voltage"
+      }
+    ]
+  },
+  {
+    "id": "H30",
+    "input_text": "555 V 母线，筛选 GaN；只接受 PG-HSOF-8 封装；母线不超过器件额定电压的 85%。",
+    "request": {
+      "raw_text": "555 V 母线，筛选 GaN；只接受 PG-HSOF-8 封装；母线不超过器件额定电压的 85%。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "package_code",
+          "value": "PG-HSOF-8",
+          "operator": "==",
+          "source_span": "只接受 PG-HSOF-8 封装",
+          "constraint_id": "C1"
+        },
+        {
+          "field": "voltage_fraction",
+          "value": 85,
+          "operator": "<=",
+          "source_span": "母线不超过器件额定电压的 85%",
+          "unit": "percent",
+          "constraint_id": "C2"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 555
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "package"
+      },
+      {
+        "id": "C2",
+        "basis": "voltage"
+      }
+    ]
+  },
+  {
+    "id": "H31",
+    "input_text": "400 V 母线，筛选 GaN；最大重复工作应力 649 V；Tj=25°C、ID=8 A、VGS=6 V 时，导通电阻最大值不超过 98 mΩ。",
+    "request": {
+      "raw_text": "400 V 母线，筛选 GaN；最大重复工作应力 649 V；Tj=25°C、ID=8 A、VGS=6 V 时，导通电阻最大值不超过 98 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rds_on",
+          "value": 98,
+          "operator": "<=",
+          "source_span": "Tj=25°C、ID=8 A、VGS=6 V 时，导通电阻最大值不超过 98 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 25,
+            "id_a": 8,
+            "vgs_v": 6
+          },
+          "value_type": "max",
+          "constraint_id": "C1"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 400,
+        "max_repetitive_voltage_v": 649
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "max_repetitive_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H32",
+    "input_text": "400 V 母线，筛选 GaN；最大重复工作应力 651 V；Tj=25°C、ID=8 A、VGS=5 V 时，导通电阻最大值不超过 102 mΩ。",
+    "request": {
+      "raw_text": "400 V 母线，筛选 GaN；最大重复工作应力 651 V；Tj=25°C、ID=8 A、VGS=5 V 时，导通电阻最大值不超过 102 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rds_on",
+          "value": 102,
+          "operator": "<=",
+          "source_span": "Tj=25°C、ID=8 A、VGS=5 V 时，导通电阻最大值不超过 102 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 25,
+            "id_a": 8,
+            "vgs_v": 5
+          },
+          "value_type": "max",
+          "constraint_id": "C1"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 400,
+        "max_repetitive_voltage_v": 651
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "max_repetitive_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H33",
+    "input_text": "385 V 母线，筛选 GaN；最大重复工作应力 600 V；Tj=25°C、ID=18 A、VGS=6 V 时，导通电阻最大值不超过 32 mΩ。",
+    "request": {
+      "raw_text": "385 V 母线，筛选 GaN；最大重复工作应力 600 V；Tj=25°C、ID=18 A、VGS=6 V 时，导通电阻最大值不超过 32 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rds_on",
+          "value": 32,
+          "operator": "<=",
+          "source_span": "Tj=25°C、ID=18 A、VGS=6 V 时，导通电阻最大值不超过 32 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 25,
+            "id_a": 18,
+            "vgs_v": 6
+          },
+          "value_type": "max",
+          "constraint_id": "C1"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 385,
+        "max_repetitive_voltage_v": 600
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "max_repetitive_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H34",
+    "input_text": "410 V 母线，筛选 GaN；最大重复工作应力 650 V；Tj=25°C、ID=1.9 A、VGS=5.5 V 时，导通电阻最大值不超过 195 mΩ。",
+    "request": {
+      "raw_text": "410 V 母线，筛选 GaN；最大重复工作应力 650 V；Tj=25°C、ID=1.9 A、VGS=5.5 V 时，导通电阻最大值不超过 195 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rds_on",
+          "value": 195,
+          "operator": "<=",
+          "source_span": "Tj=25°C、ID=1.9 A、VGS=5.5 V 时，导通电阻最大值不超过 195 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 25,
+            "id_a": 1.9,
+            "vgs_v": 5.5
+          },
+          "value_type": "max",
+          "constraint_id": "C1"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 410,
+        "max_repetitive_voltage_v": 650
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "max_repetitive_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H35",
+    "input_text": "390 V 母线，筛选 GaN；最大重复工作应力 615 V；Tj=25°C、ID=12 A、VGS=6 V 时，导通电阻最大值不超过 69 mΩ。",
+    "request": {
+      "raw_text": "390 V 母线，筛选 GaN；最大重复工作应力 615 V；Tj=25°C、ID=12 A、VGS=6 V 时，导通电阻最大值不超过 69 mΩ。",
+      "corpus_scope": "gan",
+      "hard_constraints": [
+        {
+          "field": "rds_on",
+          "value": 69,
+          "operator": "<=",
+          "source_span": "Tj=25°C、ID=12 A、VGS=6 V 时，导通电阻最大值不超过 69 mΩ",
+          "unit": "mΩ",
+          "conditions": {
+            "tj_deg_c": 25,
+            "id_a": 12,
+            "vgs_v": 6
+          },
+          "value_type": "max",
+          "constraint_id": "C1"
+        }
+      ],
+      "operating_context": {
+        "bus_voltage_v": 390,
+        "max_repetitive_voltage_v": 615
+      }
+    },
+    "criteria": [
+      {
+        "id": "bus_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "max_repetitive_voltage_v",
+        "basis": "voltage"
+      },
+      {
+        "id": "C1",
+        "basis": "resistance"
+      }
+    ]
+  },
+  {
+    "id": "H36",
+    "input_text": "供电定义同时写明母线为 400 V 和 580 V。两个值都是同一工况的要求，请据此筛选 GaN。",
+    "request": null,
+    "criteria": []
+  },
+  {
+    "id": "H37",
+    "input_text": "380 V 母线，只能装一种器件；同一封装既必须是 TOLL-8N 又必须是 DFN8080AK。请确认需求冲突。",
+    "request": null,
+    "criteria": []
+  },
+  {
+    "id": "H38",
+    "input_text": "390 V 母线；同一个额定连续电流门槛是 12 A，但用于核对这一项的壳温同时注明 Tc=25°C 与 Tc=125°C，请先确认采用哪个条件。",
+    "request": null,
+    "criteria": []
+  },
+  {
+    "id": "H39",
+    "input_text": "410 V 母线，请先帮我澄清规格：同一导通电阻条件里有两个 ID，ID=8 A 和 ID=12 A，门限是在 VGS=6 V、Tj=25°C 下最大值不超过 75 mΩ。",
+    "request": null,
+    "criteria": []
+  },
+  {
+    "id": "H40",
+    "input_text": "400 V 母线，测试表对同一项写了最高工作结温至少 150°C，又说 125°C 即可。请先确认哪项替代了另一项。",
+    "request": null,
+    "criteria": []
+  }
+]

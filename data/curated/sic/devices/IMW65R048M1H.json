@@ -1,0 +1,273 @@
+{
+  "synthetic": false,
+  "device_id": "IMW65R048M1H",
+  "manufacturer": "Infineon",
+  "technology_family": "CoolSiC M1",
+  "package_code": "PG-TO247-3",
+  "cooling_type": null,
+  "evidence_ids": {
+    "technology_family": [
+      "IMW65R048M1H_E21_EV_COVER"
+    ],
+    "package_code": [
+      "IMW65R048M1H_E21_EV_COVER"
+    ],
+    "voltage_class_context": [
+      "IMW65R048M1H_E21_EV_COVER",
+      "IMW65R048M1H_E21_EV_STATIC"
+    ],
+    "gate_operating_context": [
+      "IMW65R048M1H_E21_EV_OPERATING"
+    ],
+    "derating_review_context": [
+      "IMW65R048M1H_E23_EV_DERATING_CONTEXT"
+    ]
+  },
+  "missing_fields": {
+    "cooling_type": "not_disclosed"
+  },
+  "parameters": [
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E21_VDSS_MIN_25",
+      "device_id": "IMW65R048M1H",
+      "name": "vds_breakdown",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V (Min.; VDSS, Table 5)",
+      "value_type": "min",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 0,
+        "id_a": 0.0006,
+        "source_symbol": "VDSS",
+        "semantics": "Static drain-source voltage specification; not a separate continuous absolute-maximum rating"
+      },
+      "evidence_id": "IMW65R048M1H_E21_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E21_ID_CONT_TC25",
+      "device_id": "IMW65R048M1H",
+      "name": "id",
+      "value": 40,
+      "unit": "ampere",
+      "original_value_text": "40 A (Max.; IDDC, Tc = 25 C)",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25,
+        "tj_max_deg_c": 175,
+        "limitation": "Limited by Tj,max; Table 2 footnote 1",
+        "vgs_v": null
+      },
+      "evidence_id": "IMW65R048M1H_E21_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E21_ID_CONT_TC100",
+      "device_id": "IMW65R048M1H",
+      "name": "id",
+      "value": 28,
+      "unit": "ampere",
+      "original_value_text": "28 A (Max.; IDDC, Tc = 100 C)",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 100,
+        "tj_max_deg_c": 175,
+        "limitation": "Limited by Tj,max; Table 2 footnote 1",
+        "vgs_v": null
+      },
+      "evidence_id": "IMW65R048M1H_E21_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E21_RDS_TYP_25",
+      "device_id": "IMW65R048M1H",
+      "name": "rds_on",
+      "value": 0.048,
+      "unit": "ohm",
+      "original_value_text": "48 mOhm (Typ.; Tj = 25 C)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 18,
+        "id_a": 20.1
+      },
+      "evidence_id": "IMW65R048M1H_E21_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E21_RDS_MAX_25",
+      "device_id": "IMW65R048M1H",
+      "name": "rds_on",
+      "value": 0.064,
+      "unit": "ohm",
+      "original_value_text": "64 mOhm (Max.; Tj = 25 C)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 18,
+        "id_a": 20.1
+      },
+      "evidence_id": "IMW65R048M1H_E21_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E21_RDS_TYP_175",
+      "device_id": "IMW65R048M1H",
+      "name": "rds_on",
+      "value": 0.067,
+      "unit": "ohm",
+      "original_value_text": "67 mOhm (Typ.; Tj = 175 C)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 175,
+        "vgs_v": 18,
+        "id_a": 20.1
+      },
+      "evidence_id": "IMW65R048M1H_E21_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E21_RDS_MAX_175",
+      "device_id": "IMW65R048M1H",
+      "name": "rds_on",
+      "value": null,
+      "unit": "ohm",
+      "original_value_text": "- (Max.; Tj = 175 C)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 175,
+        "vgs_v": 18,
+        "id_a": 20.1
+      },
+      "evidence_id": "IMW65R048M1H_E21_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E22_VOLTAGE_CLASS",
+      "device_id": "IMW65R048M1H",
+      "name": "voltage_class",
+      "value": 650.0,
+      "unit": "volt",
+      "original_value_text": "650 V (cover product class; Table 1: VDS @ Tj = 25 °C)",
+      "value_type": "nominal",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25.0
+      },
+      "evidence_id": "IMW65R048M1H_E22_EV_VOLTAGE_CLASS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E24_QG_TYP_25",
+      "device_id": "IMW65R048M1H",
+      "name": "qg",
+      "value": 3.3e-08,
+      "unit": "coulomb",
+      "original_value_text": "33 nC (Typ.; QG, Table 7)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vdd_v": 400,
+        "id_a": 20.1,
+        "vgs_start_v": 0,
+        "vgs_end_v": 18
+      },
+      "evidence_id": "IMW65R048M1H_E24_EV_QG",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E24_QG_MAX_25",
+      "device_id": "IMW65R048M1H",
+      "name": "qg",
+      "value": null,
+      "unit": "coulomb",
+      "original_value_text": "- (Max.; QG, Table 7)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vdd_v": 400,
+        "id_a": 20.1,
+        "vgs_start_v": 0,
+        "vgs_end_v": 18
+      },
+      "evidence_id": "IMW65R048M1H_E24_EV_QG",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E24_QOSS_TYP_25",
+      "device_id": "IMW65R048M1H",
+      "name": "qoss",
+      "value": 7.8e-08,
+      "unit": "coulomb",
+      "original_value_text": "78 nC (Typ.; Qoss, Table 6; calculation based on Coss)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vds_v": 400,
+        "calculation_basis": "Coss",
+        "vds_start_v": null,
+        "vds_end_v": null,
+        "vgs_v": null
+      },
+      "evidence_id": "IMW65R048M1H_E24_EV_QOSS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "IMW65R048M1H_E24_QOSS_MAX_25",
+      "device_id": "IMW65R048M1H",
+      "name": "qoss",
+      "value": 1.01e-07,
+      "unit": "coulomb",
+      "original_value_text": "101 nC (Max.; Qoss, Table 6; footnote 6: calculated six sigma upper confidence bound)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vds_v": 400,
+        "calculation_basis": "Coss",
+        "vds_start_v": null,
+        "vds_end_v": null,
+        "vgs_v": null
+      },
+      "evidence_id": "IMW65R048M1H_E24_EV_QOSS",
+      "review_status": "approved",
+      "missing_reason": null
+    }
+  ],
+  "review_status": "approved",
+  "review_notes": "cooling_type仍为null，not_disclosed仅指固定PDF未明确给出可映射项目top_side/bottom_side/dual_side枚举的分类，并非没有散热路径。未建立连续VDS额定记录；Qg最大值及Qoss未明确测试条件保留缺失。"
+}

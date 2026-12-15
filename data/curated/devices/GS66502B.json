@@ -1,0 +1,383 @@
+{
+  "synthetic": false,
+  "device_id": "GS66502B",
+  "manufacturer": "Infineon",
+  "technology_family": "GaN Systems E-mode GaN",
+  "package_code": "GaNPX",
+  "cooling_type": "bottom_side",
+  "evidence_ids": {
+    "technology_family": [
+      "GS66502B_EV_TYPE"
+    ],
+    "package_code": [
+      "GS66502B_EV_RATINGS"
+    ],
+    "cooling_type": [
+      "GS66502B_EV_TYPE",
+      "GS66502B_EV_RATINGS"
+    ]
+  },
+  "missing_fields": {},
+  "parameters": [
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_CLASS",
+      "device_id": "GS66502B",
+      "name": "voltage_class",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V",
+      "value_type": "nominal",
+      "rating_kind": "not_applicable",
+      "conditions": {},
+      "evidence_id": "GS66502B_EV_TYPE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_VDS",
+      "device_id": "GS66502B",
+      "name": "vds",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25
+      },
+      "evidence_id": "GS66502B_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_VDS_TRANS",
+      "device_id": "GS66502B",
+      "name": "vds",
+      "value": 750,
+      "unit": "volt",
+      "original_value_text": "750 V",
+      "value_type": "max",
+      "rating_kind": "transient",
+      "conditions": {
+        "tc_deg_c": 25,
+        "pulse_width_s_le": 1e-06
+      },
+      "evidence_id": "GS66502B_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_BLOCK",
+      "device_id": "GS66502B",
+      "name": "vds_blocking",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V (Min.)",
+      "value_type": "min",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "vgs_v": 0,
+        "idss_a": 1.25e-05
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_ID_25",
+      "device_id": "GS66502B",
+      "name": "id",
+      "value": 7.5,
+      "unit": "ampere",
+      "original_value_text": "7.5 A",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25
+      },
+      "evidence_id": "GS66502B_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_ID_100",
+      "device_id": "GS66502B",
+      "name": "id",
+      "value": 6.3,
+      "unit": "ampere",
+      "original_value_text": "6.3 A",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 100
+      },
+      "evidence_id": "GS66502B_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_TJ_MIN",
+      "device_id": "GS66502B",
+      "name": "tj",
+      "value": -55,
+      "unit": "degree_Celsius",
+      "original_value_text": "-55 °C",
+      "value_type": "min",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25
+      },
+      "evidence_id": "GS66502B_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_TJ_MAX",
+      "device_id": "GS66502B",
+      "name": "tj",
+      "value": 150,
+      "unit": "degree_Celsius",
+      "original_value_text": "150 °C",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25
+      },
+      "evidence_id": "GS66502B_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_RDS_6V_25_typ",
+      "device_id": "GS66502B",
+      "name": "rds_on",
+      "value": 0.2,
+      "unit": "ohm",
+      "original_value_text": "200 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 6,
+        "id_a": 2.25
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_RDS_6V_25_max",
+      "device_id": "GS66502B",
+      "name": "rds_on",
+      "value": 0.26,
+      "unit": "ohm",
+      "original_value_text": "260 mΩ (max)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 6,
+        "id_a": 2.25
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_RDS_6V_150_typ",
+      "device_id": "GS66502B",
+      "name": "rds_on",
+      "value": 0.516,
+      "unit": "ohm",
+      "original_value_text": "516 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 150,
+        "vgs_v": 6,
+        "id_a": 2.25
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_RDS_6V_150_max",
+      "device_id": "GS66502B",
+      "name": "rds_on",
+      "value": null,
+      "unit": "ohm",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 150,
+        "vgs_v": 6,
+        "id_a": 2.25
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_QG_TYP",
+      "device_id": "GS66502B",
+      "name": "qg",
+      "value": 1.6e-09,
+      "unit": "coulomb",
+      "original_value_text": "1.6 nC (Typ.)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vds_v": 400,
+        "vgs_start_v": 0,
+        "vgs_end_v": 6,
+        "id_a": null
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_QG_MAX",
+      "device_id": "GS66502B",
+      "name": "qg",
+      "value": null,
+      "unit": "coulomb",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vds_v": 400,
+        "vgs_start_v": 0,
+        "vgs_end_v": 6,
+        "id_a": null
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_QOSS_TYP",
+      "device_id": "GS66502B",
+      "name": "qoss",
+      "value": 1.6e-08,
+      "unit": "coulomb",
+      "original_value_text": "16 nC (Typ.)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 0,
+        "vds_end_v": 400,
+        "vds_start_v": null
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_QOSS_MAX",
+      "device_id": "GS66502B",
+      "name": "qoss",
+      "value": null,
+      "unit": "coulomb",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 0,
+        "vds_end_v": 400,
+        "vds_start_v": null
+      },
+      "evidence_id": "GS66502B_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_VGS_MIN",
+      "device_id": "GS66502B",
+      "name": "vgs",
+      "value": -10,
+      "unit": "volt",
+      "original_value_text": "-10 V",
+      "value_type": "min",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25
+      },
+      "evidence_id": "GS66502B_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_VGS_MAX",
+      "device_id": "GS66502B",
+      "name": "vgs",
+      "value": 7,
+      "unit": "volt",
+      "original_value_text": "7 V",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25
+      },
+      "evidence_id": "GS66502B_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_DRIVE_MIN",
+      "device_id": "GS66502B",
+      "name": "vgs",
+      "value": 0,
+      "unit": "volt",
+      "original_value_text": "0 V",
+      "value_type": "min",
+      "rating_kind": "recommended",
+      "conditions": {},
+      "evidence_id": "GS66502B_EV_DRIVE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GS66502B_DRIVE_MAX",
+      "device_id": "GS66502B",
+      "name": "vgs",
+      "value": 6,
+      "unit": "volt",
+      "original_value_text": "6 V",
+      "value_type": "max",
+      "rating_kind": "recommended",
+      "conditions": {},
+      "evidence_id": "GS66502B_EV_DRIVE",
+      "review_status": "approved",
+      "missing_reason": null
+    }
+  ],
+  "review_status": "approved",
+  "review_notes": "器件参数和工况对应登记的固定版本及物理页。"
+}

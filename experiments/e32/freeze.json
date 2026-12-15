@@ -1,0 +1,8 @@
+{
+  "source_fingerprint": "dbe5831f79696c4f887eff7bb009c0c21468c849403064c5fa690243f798df87",
+  "sha256": {
+    "inputs.json": "8c80f8ad0557910b7951a5240cc1c46159e6b314b7e26d647d868e99fef96948",
+    "pdf_basis.json": "5c4f4cba6f2f84a18d02e02253f52d05c2e3bdcfac30d06de0795bada20eff60"
+  },
+  "reference_sha256": "3fff5f487ac1f4c074dfa2a8588fe24d2d2b2c55dacf5ba09436d5a57fd9bdeb"
+}

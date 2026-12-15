@@ -1,0 +1,43 @@
+{
+  "schema_version": "1",
+  "documents": [
+    {
+      "document_id": "IMW65R048M1H_rev_2.3_beccdce1",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "IMW65R048M1H"
+      ],
+      "title": "IMW65R048M1H - CoolSiC MOSFET 650 V G1",
+      "revision": "2.3",
+      "revision_date": "2025-01-20",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw65r048m1h-datasheet-en.pdf?fileId=5546d4626f229553016f85b4a66c0466",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw65r048m1h-datasheet-en.pdf",
+      "local_path": "data/raw/migration_sic/IMW65R048M1H__rev_2.3__beccdce1.pdf",
+      "sha256": "beccdce1a597b6fc810f31c70682463f04fb392e653a3482183729230182cfea",
+      "page_count": 16,
+      "downloaded_at": "2026-11-01T07:28:46.297481+00:00",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    },
+    {
+      "document_id": "IMW65R107M1H_rev_2.2_832219bf",
+      "source_type": "datasheet",
+      "manufacturer": "Infineon",
+      "device_ids": [
+        "IMW65R107M1H"
+      ],
+      "title": "IMW65R107M1H - CoolSiC MOSFET 650 V G1",
+      "revision": "2.2",
+      "revision_date": "2025-01-20",
+      "official_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw65r107m1h-datasheet-en.pdf?fileId=5546d4626f229553016f85d01cd50485",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw65r107m1h-datasheet-en.pdf",
+      "local_path": "data/raw/migration_sic/IMW65R107M1H__rev_2.2__832219bf.pdf",
+      "sha256": "832219bfafd0ffe5f6282747a7780b5f388b7e21d4c62fbef3152a1796e5a3bb",
+      "page_count": 16,
+      "downloaded_at": "2026-11-01T07:28:48.915357+00:00",
+      "review_status": "approved",
+      "review_notes": "按固定版本和 SHA-256 核对来源，页码从 PDF 文件第 1 页起计。"
+    }
+  ]
+}

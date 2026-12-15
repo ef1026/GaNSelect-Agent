@@ -1,0 +1,454 @@
+{
+  "synthetic": false,
+  "device_id": "GNP2050TD-Z",
+  "manufacturer": "ROHM",
+  "technology_family": "ROHM E-mode GaN",
+  "package_code": "TOLL-8N",
+  "cooling_type": null,
+  "evidence_ids": {
+    "technology_family": [
+      "GNP2050TD-Z_EV_TYPE"
+    ],
+    "package_code": [
+      "GNP2050TD-Z_EV_TYPE"
+    ],
+    "cooling_review_context": [
+      "GNP2050TD-Z_EV_TYPE",
+      "GNP2050TD-Z_EV_RATINGS"
+    ]
+  },
+  "missing_fields": {
+    "cooling_type": "not_disclosed"
+  },
+  "parameters": [
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_CLASS",
+      "device_id": "GNP2050TD-Z",
+      "name": "voltage_class",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V",
+      "value_type": "nominal",
+      "rating_kind": "not_applicable",
+      "conditions": {},
+      "evidence_id": "GNP2050TD-Z_EV_TYPE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_VDS",
+      "device_id": "GNP2050TD-Z",
+      "name": "vds",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {},
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_VDS_TRANS",
+      "device_id": "GNP2050TD-Z",
+      "name": "vds",
+      "value": 800,
+      "unit": "volt",
+      "original_value_text": "800 V",
+      "value_type": "max",
+      "rating_kind": "transient",
+      "conditions": {
+        "pulse_width_s": 1e-06,
+        "cumulated_stress_time_s_lt": 36000
+      },
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_BR",
+      "device_id": "GNP2050TD-Z",
+      "name": "vds_breakdown",
+      "value": 650,
+      "unit": "volt",
+      "original_value_text": "650 V (Min.)",
+      "value_type": "min",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "vgs_v": 0,
+        "tj_deg_c": 25,
+        "id_a": null
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_ID_25",
+      "device_id": "GNP2050TD-Z",
+      "name": "id",
+      "value": 31.5,
+      "unit": "ampere",
+      "original_value_text": "31.5 A",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 25,
+        "current_limit_basis": "Limited and calculated by maximum temperature allowed"
+      },
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_ID_125",
+      "device_id": "GNP2050TD-Z",
+      "name": "id",
+      "value": 14.1,
+      "unit": "ampere",
+      "original_value_text": "14.1 A",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {
+        "tc_deg_c": 125,
+        "current_limit_basis": "Limited and calculated by maximum temperature allowed"
+      },
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_TJ_MIN",
+      "device_id": "GNP2050TD-Z",
+      "name": "tj",
+      "value": -55,
+      "unit": "degree_Celsius",
+      "original_value_text": "-55 °C",
+      "value_type": "min",
+      "rating_kind": "continuous",
+      "conditions": {},
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_TJ_MAX",
+      "device_id": "GNP2050TD-Z",
+      "name": "tj",
+      "value": 150,
+      "unit": "degree_Celsius",
+      "original_value_text": "150 °C",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {},
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_RDS_5V_25_typ",
+      "device_id": "GNP2050TD-Z",
+      "name": "rds_on",
+      "value": 0.052,
+      "unit": "ohm",
+      "original_value_text": "52 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 5,
+        "id_a": 12
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_RDS_5V_25_max",
+      "device_id": "GNP2050TD-Z",
+      "name": "rds_on",
+      "value": 0.073,
+      "unit": "ohm",
+      "original_value_text": "73 mΩ (max)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 5,
+        "id_a": 12
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_RDS_5V_150_typ",
+      "device_id": "GNP2050TD-Z",
+      "name": "rds_on",
+      "value": 0.12,
+      "unit": "ohm",
+      "original_value_text": "120 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 150,
+        "vgs_v": 5,
+        "id_a": 12
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_RDS_5V_150_max",
+      "device_id": "GNP2050TD-Z",
+      "name": "rds_on",
+      "value": null,
+      "unit": "ohm",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 150,
+        "vgs_v": 5,
+        "id_a": 12
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_RDS_6V_25_typ",
+      "device_id": "GNP2050TD-Z",
+      "name": "rds_on",
+      "value": 0.05,
+      "unit": "ohm",
+      "original_value_text": "50 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 6,
+        "id_a": 12
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_RDS_6V_25_max",
+      "device_id": "GNP2050TD-Z",
+      "name": "rds_on",
+      "value": 0.07,
+      "unit": "ohm",
+      "original_value_text": "70 mΩ (max)",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 6,
+        "id_a": 12
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_RDS_6V_150_typ",
+      "device_id": "GNP2050TD-Z",
+      "name": "rds_on",
+      "value": 0.115,
+      "unit": "ohm",
+      "original_value_text": "115 mΩ (typ)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 150,
+        "vgs_v": 6,
+        "id_a": 12
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_RDS_6V_150_max",
+      "device_id": "GNP2050TD-Z",
+      "name": "rds_on",
+      "value": null,
+      "unit": "ohm",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 150,
+        "vgs_v": 6,
+        "id_a": 12
+      },
+      "evidence_id": "GNP2050TD-Z_EV_STATIC",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_QG_TYP",
+      "device_id": "GNP2050TD-Z",
+      "name": "qg",
+      "value": 6.4e-09,
+      "unit": "coulomb",
+      "original_value_text": "6.4 nC (Typ.)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vds_v": 400,
+        "vgs_start_v": 0,
+        "vgs_end_v": 6,
+        "id_a": 8
+      },
+      "evidence_id": "GNP2050TD-Z_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_QG_MAX",
+      "device_id": "GNP2050TD-Z",
+      "name": "qg",
+      "value": null,
+      "unit": "coulomb",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vds_v": 400,
+        "vgs_start_v": 0,
+        "vgs_end_v": 6,
+        "id_a": 8
+      },
+      "evidence_id": "GNP2050TD-Z_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_QOSS_TYP",
+      "device_id": "GNP2050TD-Z",
+      "name": "qoss",
+      "value": 6e-08,
+      "unit": "coulomb",
+      "original_value_text": "60 nC (Typ.)",
+      "value_type": "typ",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 0,
+        "vds_end_v": 400,
+        "vds_start_v": 0
+      },
+      "evidence_id": "GNP2050TD-Z_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_QOSS_MAX",
+      "device_id": "GNP2050TD-Z",
+      "name": "qoss",
+      "value": null,
+      "unit": "coulomb",
+      "original_value_text": "Max. blank",
+      "value_type": "max",
+      "rating_kind": "not_applicable",
+      "conditions": {
+        "tj_deg_c": 25,
+        "vgs_v": 0,
+        "vds_end_v": 400,
+        "vds_start_v": 0
+      },
+      "evidence_id": "GNP2050TD-Z_EV_CHARGE",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_VGS_MIN",
+      "device_id": "GNP2050TD-Z",
+      "name": "vgs",
+      "value": -10,
+      "unit": "volt",
+      "original_value_text": "-10 V",
+      "value_type": "min",
+      "rating_kind": "continuous",
+      "conditions": {},
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_VGS_MAX",
+      "device_id": "GNP2050TD-Z",
+      "name": "vgs",
+      "value": 6.5,
+      "unit": "volt",
+      "original_value_text": "6.5 V",
+      "value_type": "max",
+      "rating_kind": "continuous",
+      "conditions": {},
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": null
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_DRIVE_MIN",
+      "device_id": "GNP2050TD-Z",
+      "name": "vgs",
+      "value": null,
+      "unit": "volt",
+      "original_value_text": "No recommended drive range in reviewed ratings",
+      "value_type": "min",
+      "rating_kind": "recommended",
+      "conditions": {},
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    },
+    {
+      "synthetic": false,
+      "parameter_id": "GNP2050TD-Z_DRIVE_MAX",
+      "device_id": "GNP2050TD-Z",
+      "name": "vgs",
+      "value": null,
+      "unit": "volt",
+      "original_value_text": "No recommended drive range in reviewed ratings",
+      "value_type": "max",
+      "rating_kind": "recommended",
+      "conditions": {},
+      "evidence_id": "GNP2050TD-Z_EV_RATINGS",
+      "review_status": "approved",
+      "missing_reason": "not_disclosed"
+    }
+  ],
+  "review_status": "approved",
+  "review_notes": "器件参数和工况对应登记的固定版本及物理页。"
+}
